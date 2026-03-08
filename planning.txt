@@ -1,0 +1,52 @@
+Goal: software engineer/backend engineer/ Site Reliability Engineer
+===========================================================
+BE  Desc.
+work on APIs, DBs, authentication, performance optimization
+BE Tech Stack 
+Go/Python/Java
+AWS
+Caching (Redis)
+Docker
+Kubernetes
+
+BE Daily Work
+Design APIs
+Handle Concurrency
+Improve latency
+Debug production issues
+
+BE Mindset
+"Build features that are scalable and reliable"
+===========================================================
+SRE Desc.
+build reliability systems and ensure systems stay up and fast
+systems include large scale APIs, payment systems, data pipelines, cloud infra.
+
+SRE Tech Stack. 
+Go/Python
+Linux
+Networking
+Kubernetes
+===========================================================
+Backend Engineer (Go)
+Platform Backend Engineer
+Infra Backend Engineer
+===========================================================
+AWS Projects
+1. S3 File Upload API
+Uses: Amazon S3, AWS SDK for Go
+Build: Go API -> POST/upload -> Accept a file and upload to s3 and return a file URL
+Learn: IAM credentials, Buckets, Object storage, SDK usage
+2. DynamoDB CRUD API
+Uses: Amazon DynamoDB
+Build: POST /user, GET /user/{id}
+Learn: NOSQL modeling, Partition keys, AWS SDK usage, Cloud persistence vs in-memory
+3. Go Lambda Function (Serverless intro)
+Uses: AWS Lambda, Amazon API Gateway
+Build: GET /health
+Learn: Event-driven architecture, Cold Starts, Deployment packaging, Cloud-native thinking
+4. Deploy Go API to EC2
+Uses: Amazon EC2
+Take one previous APIs and: Launch EC2, SSH in, Install Go, Run binary, Open port via security group
+Learn: Linux in cloud, Networking, Public IPs, Basic infra skills
+===========================================================
